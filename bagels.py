@@ -8,3 +8,8 @@ def main():
     while True:
         secretNUM = getSecretNum()
         print("I have thought up a number ")
+        print(f"You have {MAX_GUESSES} guesses to get")
+
+        numGuesses = 1
+        while numGuesses <= MAX_GUESSES:
+            guess = ""

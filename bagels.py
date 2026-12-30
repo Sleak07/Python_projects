@@ -20,3 +20,13 @@ def main():
         clues = getClues(guess, secretNUM)
         print(clues)
         numGuesses += 1
+        if guess == secretNUM:
+            break  # its correct so break loop
+        if numGuesses > MAX_GUESSES:
+            print("You ran out of guesses")
+            print(f"The answer was {secretNUM}")
+
+        print("Do you want to play again? (yes or no)")
+        if not input(">").lower().startswith("y"):
+            break
+    print("Thanks for playing")

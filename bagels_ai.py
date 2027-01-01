@@ -59,7 +59,7 @@ def getSecretNum():
     return secretNum
 
 
-def getClues(guess, secretNum):
+def getClues(guess: str, secretNum: str):
     """Returns a string of the pico/fermi/bagels clues."""
     if guess == secretNum:
         return "You got it!"
